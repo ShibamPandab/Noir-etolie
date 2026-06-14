@@ -7,7 +7,7 @@ const celebLooks = [
     event: "Met Gala 2025",
     outfit: "Bespoke Sculpted Gilded Armor Gown",
     details: "Hand-molded 24k gold leaf corset paired with structural raw silk draping, crafted over 450 hours at our Paris atelier.",
-    image: "https://images.unsplash.com/photo-1549060261-53298175b57a?q=80&w=1200&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1589083133356-aa13ceaef7fd?q=80&w=1200&auto=format&fit=crop",
   },
   {
     id: 2,
